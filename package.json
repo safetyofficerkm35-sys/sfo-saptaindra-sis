@@ -1,0 +1,26 @@
+{
+  "name": "sfo-hauling-sis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SFO Hauling SIS - Node.js, SQLite, PWA offline-first",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "dev": "node --watch server.cjs",
+    "build:css": "tailwindcss -i ./src/input.css -o ./public/css/app.css --minify"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "bootstrap": "^5.3.8",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "tailwindcss": "^4.1.17"
+  }
+}

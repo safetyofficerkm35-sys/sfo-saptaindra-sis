@@ -1,0 +1,55 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "tailwindcss";
+
+@source "../public/**/*.html";
+@source "../public/**/*.js";
+
+:root { --sfo-teal: #004d4d; }
+body { background: #f3f6f8; color: #263238; }
+.sfo-header { background: var(--sfo-teal); color: white; }
+.sfo-logo { max-height: 72px; max-width: 220px; object-fit: contain; }
+.section-heading { color: var(--sfo-teal); border-bottom: 2px solid #dce5e8; padding-bottom: .5rem; }
+.form-label { font-weight: 650; }
+.form-control, .form-select { min-height: 44px; }
+.result-box { background: #eef7f6; border-left: 5px solid var(--sfo-teal); }
+.status-pill { font-size: .8rem; }
+@media print {
+  .no-print, .navbar { display: none !important; }
+  body { background: white; }
+  .card { box-shadow: none !important; border: 0 !important; }
+}
+
+.sfo-container { max-width: 900px; margin-left: auto; margin-right: auto; padding-left: 12px; padding-right: 12px; }
+.logo-area { background: #fff; text-align: center; padding: 18px 10px; }
+.sfo-wordmark { width: min(100%, 340px); max-height: 125px; object-fit: contain; }
+.title-area { background: #004d4d; color: #fff; text-align: center; padding: 20px 16px; }
+.title-area h1 { font-size: clamp(1.15rem, 3vw, 1.8rem); font-weight: 700; margin: 0; }
+.title-area h2 { font-size: clamp(.9rem, 2vw, 1.15rem); font-weight: 500; margin: 5px 0 0; }
+.title-area .subtitle { font-size: .95rem; opacity: .92; margin-top: 6px; }
+.sfo-form { padding: 22px; }
+.section-title { text-align: center; font-size: 1.25rem; font-weight: 700; color: #004d4d; border-bottom: 2px solid #e0e6ed; padding-bottom: 8px; margin: 16px 0 12px; }
+.form-card { background: #fafbfe; border: 1px solid #e0e6ed; border-radius: 12px; padding: 18px; margin-bottom: 18px; }
+.form-card .form-label { display: block; margin-top: 12px; margin-bottom: 6px; color: #333; font-size: 1rem; }
+.form-card .form-control, .form-card .form-select { font-size: 1rem; padding: .7rem .85rem; min-height: 48px; }
+.edit-nama-btn { white-space: nowrap; }
+.note { color: #444; }
+@media (max-width: 576px) {
+  .sfo-form { padding: 14px !important; }
+  .form-card { padding: 13px; }
+}
+@media print {
+  .sfo-container { max-width: 100%; margin: 0; }
+  .sfo-form, .sfo-main-header { box-shadow: none !important; }
+  .form-card { break-inside: avoid; }
+}
+
+.brand-logos { display: flex; align-items: center; justify-content: center; gap: 28px; flex-wrap: wrap; }
+.brand-divider { width: 1px; height: 76px; background: #d9e0e3; }
+.sfo-wordmark { width: 150px; max-height: 110px; object-fit: contain; }
+.alamtri-wordmark { width: 250px; max-height: 115px; object-fit: contain; }
+@media (max-width: 480px) {
+  .brand-logos { gap: 14px; }
+  .sfo-wordmark { width: 105px; }
+  .alamtri-wordmark { width: 175px; }
+  .brand-divider { height: 56px; }
+}
