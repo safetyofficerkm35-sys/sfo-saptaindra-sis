@@ -43,17 +43,6 @@ body { background: #f3f6f8; color: #263238; }
   .form-card { break-inside: avoid; }
 }
 
-.brand-logos { display: flex; align-items: center; justify-content: center; gap: 28px; flex-wrap: wrap; }
-.brand-divider { width: 1px; height: 76px; background: #d9e0e3; }
-.sfo-wordmark { width: 150px; max-height: 110px; object-fit: contain; }
-.alamtri-wordmark { width: 250px; max-height: 115px; object-fit: contain; }
-@media (max-width: 480px) {
-  .brand-logos { gap: 14px; }
-  .sfo-wordmark { width: 105px; }
-  .alamtri-wordmark { width: 175px; }
-  .brand-divider { height: 56px; }
-}
-
 .brand-logos {
   display: flex;
   justify-content: center;
