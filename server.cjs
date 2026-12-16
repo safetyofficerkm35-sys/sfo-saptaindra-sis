@@ -17,9 +17,16 @@ const app = express();
 const PORT = Number(process.env.PORT || 3000);
 const HOST = process.env.HOST || '0.0.0.0';
 
-const DATA_DIR = path.join(__dirname, 'data');
+// Folder database lokal dan Vercel
+const DATA_DIR = process.env.VERCEL
+  ? '/tmp/sfo-data'
+  : path.join(__dirname, 'data');
 
+// Pastikan folder tersedia
 fs.mkdirSync(DATA_DIR, { recursive: true });
+
+// Lokasi database SQLite
+const DB_PATH = path.join(DATA_DIR, 'sfo.sqlite');
 
 // ==========================================
 // KONFIGURASI SUPABASE
