@@ -53,3 +53,19 @@ body { background: #f3f6f8; color: #263238; }
   .alamtri-wordmark { width: 175px; }
   .brand-divider { height: 56px; }
 }
+
+.brand-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.alamtri-wordmark {
+  display: block;
+  max-width: 220px;
+  max-height: 90px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
